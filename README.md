@@ -1,13 +1,12 @@
-- 👋 Hi, I’m @atramUCSD
-- 👀 I’m interested in:
-  - Videogames
-  - Esports
-  - Basketball/Soccer/Tennis/Football
-- 🌱 I’m currently learning
-  - React/React JS
-  - WordPress
-  - Adobe XD
-  - Adobe Illustrator
-- 📫 How to reach me: 
-  - Number: 760-500-6934
-  - Email: atramwebui@gmail.com
+### Alan Tram
+
+UI/UX software engineer for enterprise service platforms. I take a usability finding to a working interface on Palantir Foundry or ServiceNow, and write the front end myself.
+
+- Portfolio: https://www.alantram.com
+- LinkedIn: https://www.linkedin.com/in/alan-tram/
+- Email: atramwebui@gmail.com
+
+👀 I’m interested in:
+- Videogames
+- Esports
+- Basketball/Soccer/Tennis/Football
